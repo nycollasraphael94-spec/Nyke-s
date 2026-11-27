@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acessa Next - Consulta</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="topo">
+        <a href="perfil.html" class="marca">
+            <img src="IMAGENS/logo.jpg" alt="" class="logo-pequena">
+            <span>Acessa Next</span>
+        </a>
+        <button class="botao-sair" id="sair">Sair</button>
+    </header>
+
+    <div class="layout">
+        <aside class="menu">
+            <p class="menu-titulo">MENU PRINCIPAL</p>
+            <a href="perfil.html" class="menu-link">Meu perfil</a>
+            <a href="consulta.html" class="menu-link ativo">Consulta de usuários</a>
+        </aside>
+
+        <main class="conteudo">
+            <div class="titulo-pagina">
+                <div>
+                    <p class="caminho">Início / Consulta</p>
+                    <h1>Consulta de usuários</h1>
+                    <p>Pesquise e consulte os usuários cadastrados.</p>
+                </div>
+            </div>
+
+            <section class="cartao">
+                <div class="consulta-topo">
+                    <div>
+                        <h2>Usuários cadastrados</h2>
+                        <p class="texto-secundario">Lista demonstrativa de usuários do sistema.</p>
+                    </div>
+                    <span class="contador" id="contador">5 usuários</span>
+                </div>
+
+                <div class="campo-pesquisa">
+                    <label for="pesquisa">Pesquisar usuário</label>
+                    <input type="search" id="pesquisa" placeholder="Digite um nome ou e-mail...">
+                </div>
+
+                <div class="tabela-responsiva">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Nome</th>
+                                <th>E-mail</th>
+                                <th>Departamento</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="listaUsuarios">
+                            <tr>
+                                <td>Mariana Costa</td>
+                                <td>mariana@email.com</td>
+                                <td>Administrativo</td>
+                                <td><span class="etiqueta">Ativo</span></td>
+                            </tr>
+                            <tr>
+                                <td>Lucas Ferreira</td>
+                                <td>lucas@email.com</td>
+                                <td>Financeiro</td>
+                                <td><span class="etiqueta">Ativo</span></td>
+                            </tr>
+                            <tr>
+                                <td>Ana Oliveira</td>
+                                <td>ana@email.com</td>
+                                <td>Recursos Humanos</td>
+                                <td><span class="etiqueta">Ativo</span></td>
+                            </tr>
+                            <tr>
+                                <td>Pedro Santos</td>
+                                <td>pedro@email.com</td>
+                                <td>Estoque</td>
+                                <td><span class="etiqueta inativo">Inativo</span></td>
+                            </tr>
+                            <tr>
+                                <td>Beatriz Lima</td>
+                                <td>beatriz@email.com</td>
+                                <td>Comercial</td>
+                                <td><span class="etiqueta">Ativo</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p id="semResultado" class="sem-resultado">Nenhum usuário encontrado.</p>
+                <p class="aviso">Os dados exibidos são fictícios e utilizados apenas para testar a interface.</p>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

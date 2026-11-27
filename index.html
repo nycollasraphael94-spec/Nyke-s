@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acessa Next - Login</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="login-body">
+
+       <!--
+Descricao:  JavaScript aplicado a Formulários
+nome_arquivo: desafios java
+nome_exercicio: JavaScript aplicado a Formulários
+nome_aluno: Nycollas raphael dos santos silva
+email_aluno: nycollas.silva4@aluno.cps.sp.gov.br
+turma: WEBI-ISW028-A
+-->
+
+    <main class="login-container">
+        <section class="login-card">
+            <div class="logo-area">
+                <img src="IMAGENS/logo.jpg" alt="Logo Acessa Next" class="logo">
+                <div>
+                    <h1>Acessa Next</h1>
+                    <p>Sistema de gerenciamento</p>
+                </div>
+            </div>
+
+            <div class="login-title">
+                <h2>Bem-vindo!</h2>
+                <p>Entre com seus dados para acessar o sistema.</p>
+            </div>
+
+            <form id="loginForm">
+                <div class="campo">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" placeholder="Digite seu e-mail" required>
+                </div>
+
+                <div class="campo">
+                    <label for="senha">Senha</label>
+                    <input type="password" id="senha" placeholder="Digite sua senha" required>
+                </div>
+
+                <p id="mensagemLogin" class="mensagem" aria-live="polite"></p>
+                <button type="submit" class="botao botao-principal largura-total">Entrar no sistema</button>
+            </form>
+
+            <p class="login-dica">Acesso demonstrativo: utilize qualquer e-mail e senha.</p>
+        </section>
+        <p class="rodape-login">© 2026 Acessa Next · Protótipo acadêmico</p>
+    </main>
+</body>
+</html>
