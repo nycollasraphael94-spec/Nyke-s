@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Acessa Next – Wireframe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eceae4;--paper:#fff;--ink:#2b2b2b;--mute:#777;--line:#9a9a9a;--fill:#e3e3e3;--hi:#fff3b0}
+@media (prefers-color-scheme:dark){:root{--bg:#1d1d1d;--paper:#2a2a2a;--ink:#eee;--mute:#aaa;--line:#777;--fill:#3a3a3a;--hi:#5a4f10}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Patrick Hand","Comic Sans MS",cursive,sans-serif;font-size:18px;line-height:1.35}
+.wrap{max-width:1200px;margin:0 auto;padding:24px 16px}
+h1{margin:0;font-size:32px;font-weight:400}
+.sub{color:var(--mute);margin:4px 0 20px}
+.grid{display:grid;grid-template-columns:260px 1fr;gap:24px}
+@media(max-width:820px){.grid{grid-template-columns:1fr}}
+.nav button{display:block;width:100%;text-align:left;font:inherit;color:inherit;background:var(--paper);border:2px solid var(--line);border-radius:6px;padding:10px 12px;margin-bottom:10px;cursor:pointer}
+.nav button.on{background:var(--hi);border-style:dashed}
+.nav small{display:block;color:var(--mute);font-size:15px}
+.note{border:2px dashed var(--line);border-radius:6px;padding:12px;margin-top:16px;background:var(--paper)}
+.note h3{margin:0 0 6px;font-weight:400;font-size:20px}
+.note ul{margin:0;padding-left:20px}
+.frame{border:3px solid var(--ink);border-radius:10px;background:var(--paper);overflow:hidden}
+.bar{display:flex;gap:6px;align-items:center;padding:8px 12px;border-bottom:2px solid var(--ink);background:var(--fill)}
+.bar i{width:11px;height:11px;border-radius:50%;border:2px solid var(--ink)}
+.bar span{margin-left:10px;flex:1;border:2px solid var(--line);border-radius:12px;padding:0 10px;font-size:15px;color:var(--mute);background:var(--paper)}
+.screen{display:none;min-height:520px}.screen.on{display:block}
+.box{border:2px solid var(--line);border-radius:4px;padding:8px 10px;background:var(--paper)}
+.ph{background:var(--fill);border:2px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--mute)}
+.btn{font:inherit;color:inherit;border:2px solid var(--ink);background:var(--fill);border-radius:4px;padding:6px 14px;cursor:pointer}
+.btn.big{width:100%;padding:10px}
+input{font:inherit;color:inherit;width:100%;border:2px solid var(--line);border-radius:4px;padding:7px 10px;background:var(--paper)}
+label{display:block;margin:10px 0 3px}
+.lg{display:flex;justify-content:center;padding:36px 12px}
+.card{width:100%;max-width:380px;border:2px solid var(--ink);border-radius:6px;padding:22px}
+.brand{display:flex;gap:10px;align-items:center;margin-bottom:16px}
+.brand .ph{width:44px;height:44px;border-radius:4px;font-size:13px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:10px 16px;border-bottom:2px solid var(--line)}
+.app{display:grid;grid-template-columns:170px 1fr;min-height:470px}
+@media(max-width:560px){.app{grid-template-columns:1fr}.side{border-right:0!important;border-bottom:2px solid var(--line)}}
+.side{border-right:2px solid var(--line);padding:14px}
+.side a{display:block;padding:7px 8px;margin-bottom:6px;border:2px solid transparent;border-radius:4px;cursor:pointer}
+.side a.on{border-color:var(--ink);background:var(--hi)}
+.main{padding:18px}
+.crumb{color:var(--mute);font-size:15px}
+.main h2{margin:2px 0 4px;font-weight:400;font-size:26px}
+.row{display:flex;gap:14px;align-items:center}
+.av{width:64px;height:64px;border-radius:50%;flex:none}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+@media(max-width:560px){.info{grid-template-columns:1fr}}
+.info small{display:block;color:var(--mute);font-size:15px}
+table{width:100%;border-collapse:collapse;margin-top:12px}
+th,td{border:2px solid var(--line);padding:6px 8px;text-align:left}
+th{background:var(--fill);font-weight:400}
+.tag{border:2px solid var(--ink);border-radius:10px;padding:0 8px;font-size:15px}
+.tag.off{border-style:dashed;color:var(--mute)}
+.scroll{overflow-x:auto}
+.legend{margin-top:14px;color:var(--mute);font-size:15px}
+</style>
+</head>
+<body>
+  
+  <!--
+Descricao:  JavaScript aplicado a Formulários
+nome_arquivo: desafios java
+nome_exercicio: JavaScript aplicado a Formulários
+nome_aluno: Nycollas raphael dos santos silva
+email_aluno: nycollas.silva4@aluno.cps.sp.gov.br
+turma: WEBI-ISW028-A
+-->
+
+<div class="wrap">
+  <h1>Acessa Next – Wireframe</h1>
+  <p class="sub">Protótipo de baixa fidelidade · 3 telas · clique nos botões e links para navegar</p>
+
+  <div class="grid">
+    <div>
+      <div class="nav" id="nav">
+        <button data-go="login" class="on">Tela 1 – Login<small>Entrada no sistema</small></button>
+        <button data-go="perfil">Tela 2 – Meu perfil<small>Dados do usuário</small></button>
+        <button data-go="consulta">Tela 3 – Consulta<small>Busca e lista de usuários</small></button>
+      </div>
+      <div class="note" id="note"></div>
+    </div>
+
+    <div>
+      <div class="frame">
+        <div class="bar"><i></i><i></i><i></i><span id="url">index.html</span></div>
+
+        <!-- LOGIN -->
+        <section class="screen on" id="login">
+          <div class="lg"><div class="card">
+            <div class="brand"><div class="ph">logo</div><div><strong>Acessa Next</strong><br><small style="color:var(--mute)">Sistema de gerenciamento</small></div></div>
+            <h2 style="margin:0;font-weight:400">Bem-vindo!</h2>
+            <p style="margin:2px 0 8px;color:var(--mute)">Entre com seus dados para acessar o sistema.</p>
+            <label>E-mail</label><input placeholder="Digite seu e-mail" id="wfEmail">
+            <label>Senha</label><input type="password" placeholder="Digite sua senha">
+            <p style="min-height:22px;margin:6px 0;color:var(--mute);font-size:15px">[ área de mensagem de erro ]</p>
+            <button class="btn big" data-go="perfil">Entrar no sistema</button>
+            <p class="legend" style="text-align:center">Acesso demonstrativo: qualquer e-mail e senha</p>
+          </div></div>
+        </section>
+
+        <!-- PERFIL -->
+        <section class="screen" id="perfil">
+          <div class="top"><div class="brand" style="margin:0"><div class="ph" style="width:32px;height:32px;font-size:11px">logo</div><strong>Acessa Next</strong></div><button class="btn" data-go="login">Sair</button></div>
+          <div class="app">
+            <div class="side"><small style="color:var(--mute)">MENU PRINCIPAL</small>
+              <a class="on" data-go="perfil">Meu perfil</a><a data-go="consulta">Consulta de usuários</a></div>
+            <div class="main">
+              <div class="crumb">Início / Perfil</div>
+              <h2>Meu perfil</h2><p style="margin:0;color:var(--mute)">Confira suas informações cadastradas.</p>
+              <div class="box" style="margin-top:14px">
+                <div class="row"><div class="ph av" id="av">U</div><div><strong id="nm" style="font-size:22px">Usuário</strong><br><span style="color:var(--mute)">Usuário do sistema</span></div></div>
+                <h3 style="margin:16px 0 0;font-weight:400">Informações pessoais</h3>
+                <div class="info">
+                  <div class="box"><small>Nome completo</small><span id="nm2">Usuário</span></div>
+                  <div class="box"><small>E-mail</small><span id="em">usuario@email.com</span></div>
+                  <div class="box"><small>Tipo de acesso</small>Usuário padrão</div>
+                  <div class="box"><small>Status</small><span class="tag">Ativo</span></div>
+                </div>
+                <p class="legend" style="margin:0">Informações de demonstração acadêmica.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- CONSULTA -->
+        <section class="screen" id="consulta">
+          <div class="top"><div class="brand" style="margin:0"><div class="ph" style="width:32px;height:32px;font-size:11px">logo</div><strong>Acessa Next</strong></div><button class="btn" data-go="login">Sair</button></div>
+          <div class="app">
+            <div class="side"><small style="color:var(--mute)">MENU PRINCIPAL</small>
+              <a data-go="perfil">Meu perfil</a><a class="on" data-go="consulta">Consulta de usuários</a></div>
+            <div class="main">
+              <div class="crumb">Início / Consulta</div>
+              <h2>Consulta de usuários</h2><p style="margin:0;color:var(--mute)">Pesquise e consulte os usuários cadastrados.</p>
+              <div class="box" style="margin-top:14px">
+                <div class="row" style="justify-content:space-between"><strong>Usuários cadastrados</strong><span class="tag" id="cnt">5 usuários</span></div>
+                <label>Pesquisar usuário</label><input type="search" id="q" placeholder="Digite um nome ou e-mail...">
+                <div class="scroll"><table>
+                  <thead><tr><th>Nome</th><th>E-mail</th><th>Departamento</th><th>Status</th></tr></thead>
+                  <tbody id="tb">
+                    <tr><td>Mariana Costa</td><td>mariana@email.com</td><td>Administrativo</td><td><span class="tag">Ativo</span></td></tr>
+                    <tr><td>Lucas Ferreira</td><td>lucas@email.com</td><td>Financeiro</td><td><span class="tag">Ativo</span></td></tr>
+                    <tr><td>Ana Oliveira</td><td>ana@email.com</td><td>Recursos Humanos</td><td><span class="tag">Ativo</span></td></tr>
+                    <tr><td>Pedro Santos</td><td>pedro@email.com</td><td>Estoque</td><td><span class="tag off">Inativo</span></td></tr>
+                    <tr><td>Beatriz Lima</td><td>beatriz@email.com</td><td>Comercial</td><td><span class="tag">Ativo</span></td></tr>
+                  </tbody></table></div>
+                <p id="none" style="display:none;color:var(--mute)">Nenhum usuário encontrado.</p>
+                <p class="legend" style="margin-bottom:0">Dados fictícios, apenas para testar a interface.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+      <p class="legend">Legenda: caixas cinza = imagens ou ícones · bordas tracejadas = tela selecionada · textos reais do projeto.</p>
+    </div>
+  </div>
+</div>
+
+<script>
+const info={
+ login:{url:"index.html",t:"Tela 1 – Login",l:["Objetivo: identificar o usuário","E-mail e senha obrigatórios","Mensagem de erro abaixo dos campos","Botão “Entrar” leva ao perfil"]},
+ perfil:{url:"perfil.html",t:"Tela 2 – Meu perfil",l:["Objetivo: mostrar os dados do usuário","Avatar com a inicial do nome","Nome e e-mail vêm do login","Menu lateral e botão Sair"]},
+ consulta:{url:"consulta.html",t:"Tela 3 – Consulta",l:["Objetivo: pesquisar usuários","Busca filtra a tabela em tempo real","Contador de resultados","Aviso quando nada é encontrado"]}
+};
+function go(id){
+  document.querySelectorAll(".screen").forEach(s=>s.classList.toggle("on",s.id===id));
+  document.querySelectorAll("#nav button").forEach(b=>b.classList.toggle("on",b.dataset.go===id));
+  document.getElementById("url").textContent=info[id].url;
+  document.getElementById("note").innerHTML="<h3>"+info[id].t+"</h3><ul>"+info[id].l.map(x=>"<li>"+x+"</li>").join("")+"</ul>";
+  if(id==="perfil"){
+    const e=document.getElementById("wfEmail").value.trim();
+    if(e){const n=e.split("@")[0];const nome=n.charAt(0).toUpperCase()+n.slice(1);
+      nm.textContent=nm2.textContent=nome;em.textContent=e;av.textContent=nome[0];}
+  }
+}
+document.addEventListener("click",e=>{const t=e.target.closest("[data-go]");if(t)go(t.dataset.go);});
+document.getElementById("q").addEventListener("input",e=>{
+  const v=e.target.value.toLowerCase();let c=0;
+  document.querySelectorAll("#tb tr").forEach(r=>{const m=r.textContent.toLowerCase().includes(v);r.style.display=m?"":"none";if(m)c++;});
+  cnt.textContent=c+(c===1?" usuário":" usuários");
+  document.getElementById("none").style.display=c?"none":"block";
+});
+go("login");
+</script>
+</body>
+</html>
